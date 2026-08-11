@@ -1,0 +1,66 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+    <title>AdogoMoviez</title>
+
+    <link rel="stylesheet" href="css/style.css" />
+  </head>
+
+  <body>
+    <header>
+      <h1>AdogoMoviez</h1>
+      <p>Search for a movie and discover something worth watching.</p>
+    </header>
+
+    <main>
+      <section class="search-section">
+        <form id="searchForm">
+          <input
+            type="text"
+            id="movieInput"
+            placeholder="Enter a movie title"
+          />
+
+          <button type="submit">Search</button>
+        </form>
+
+        <p id="errorMessage"></p>
+      </section>
+
+      <div id="loadingSpinner" class="hidden">Searching...</div>
+
+      <section id="movieContainer" class="movie-container">
+        <img id="moviePoster" src="" alt="Movie poster" />
+
+        <div class="movie-info">
+          <h2 id="movieTitle"></h2>
+
+          <p>
+            <strong>Year:</strong>
+            <span id="movieYear"></span>
+          </p>
+
+          <p>
+            <strong>Rating:</strong>
+            <span id="movieRating"></span>
+          </p>
+
+          <p id="moviePlot"></p>
+
+          <button id="favoriteButton">Add to Favorites</button>
+        </div>
+      </section>
+
+      <section class="favorites-section">
+        <h2>My Favorites</h2>
+
+        <div id="favoritesContainer"></div>
+      </section>
+    </main>
+
+    <script src="js/script.js"></script>
+  </body>
+</html>
